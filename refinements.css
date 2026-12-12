@@ -165,3 +165,24 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
   .floating-contact { width:60px; height:60px; right:18px; bottom:max(18px,env(safe-area-inset-bottom)); }
   .whatsapp-label { display:none; }
 }
+
+/* A small neutral backing makes the original navy wordmark legible without recoloring it. */
+.brand, .footer-brand {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: #e9f0f6;
+}
+.brand picture, .brand img, .footer-brand img { display: block; }
+.brand { flex: 0 1 auto; min-width: 0; margin-right: 12px; }
+.brand img, .footer-brand img { width: 192px; max-width: 100%; height: auto; }
+.brand img { width: auto; height: 62px; object-fit: contain; }
+.nav-actions { flex: 0 0 auto; }
+@media (max-width: 920px) {
+  .footer-brand { justify-self: center; }
+}
+@media (max-width: 580px) {
+  .brand img { height: 49px; }
+}
